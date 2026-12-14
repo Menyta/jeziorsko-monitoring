@@ -1,5 +1,19 @@
 [
   {
+    "data": "2026-12-14",
+    "godzina_utc": "",
+    "rzedna": 116.65,
+    "zmiana_rzednej": -0.04,
+    "napelnienie": 37.23,
+    "zmiana_napelnienia": -0.8,
+    "doplyw": 24.31,
+    "odplyw": 33.57,
+    "rezerwa": 176.74,
+    "zrodlo": "Wody Polskie - RZGW Poznań",
+    "pdf": "https://www.gov.pl/attachment/f0ff8836-c39f-43ef-a7d6-3c0bbe109c46",
+    "pobrano": "2026-12-14T10:33:00+00:00"
+  },
+  {
     "data": "2026-12-11",
     "godzina_utc": "",
     "rzedna": 116.75,
